@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 848409ee8ba454f42a5ddff137688a27, type: 3}
+  m_Name: ReferenceImageLibraryPrac5
+  m_EditorClassIdentifier: 
+  m_GuidLow: 4949815642437360966
+  m_GuidHigh: 17664700311316157101
+  m_DataStore:
+    m_Storage: []
+  m_Images:
+  - m_SerializedGuid:
+      m_GuidLow: 4996727005888226784
+      m_GuidHigh: 15575523663777117603
+    m_SerializedTextureGuid:
+      m_GuidLow: 10927123247129205806
+      m_GuidHigh: 2076784776820348458
+    m_Size: {x: 0.254, y: 0.127}
+    m_SpecifySize: 1
+    m_Name: Sphere
+    m_Texture: {fileID: 2800000, guid: ea0c9c2ef0b297a42ad65051c038d21c, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 5072404840008493925
+      m_GuidHigh: 18434587293676788404
+    m_SerializedTextureGuid:
+      m_GuidLow: 18069723381797132890
+      m_GuidHigh: 11079749984703916267
+    m_Size: {x: 0.1, y: 0.1}
+    m_SpecifySize: 1
+    m_Name: Cylinder
+    m_Texture: {fileID: 2800000, guid: a1969a5a8dadfac4eba86a76e82dc399, type: 3}
