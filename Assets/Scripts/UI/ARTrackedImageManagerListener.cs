@@ -5,6 +5,10 @@ using UnityEngine.XR.ARFoundation;
 [RequireComponent(typeof(ARTrackedImageManager))]
 public class ARTrackedImageManagerListener : MonoBehaviour
 {
+    [SerializeField, Range(0.01f, 1f)]
+    float m_SpawnedObjectScale = 0.1f;
+
+
     [SerializeField] TextMeshProUGUI text;
 
     [SerializeField] TextMeshProUGUI textListener;
@@ -37,7 +41,7 @@ public class ARTrackedImageManagerListener : MonoBehaviour
     {
         textListener.text = "\nListener Activated\n";
         foreach (var image in eventArgs.added)
-            image.transform.localScale = new Vector3(0.1f, 0.1f, 0.1f);
+            image.transform.localScale = Vector3.one * m_SpawnedObjectScale;
 
         if (eventArgs.updated.Count > 0)
         {

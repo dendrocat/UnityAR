@@ -23,6 +23,12 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Practice6/Practice6.unity
     guid: 2f7106b7d2112654e85ebdd7f8a7e211
+  - enabled: 1
+    path: Assets/Scenes/Practice7/Practice7.unity
+    guid: 8d49ac5d4d12c5d4385fddf514109152
+  - enabled: 1
+    path: Assets/Scenes/Practice8/Practice8.unity
+    guid: 9239089879d1ed545b1ba73750dade08
   m_configObjects:
     UnityEditor.XR.ARCore.ARCoreSettings: {fileID: 11400000, guid: db19942d593645146bd689f706d28422, type: 2}
     UnityEditor.XR.ARKit.ARKitSettings: {fileID: 11400000, guid: 694675f5657ac7e438712d38c377156b, type: 2}

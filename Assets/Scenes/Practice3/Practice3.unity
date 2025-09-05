@@ -240,7 +240,7 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 6570739208250686916, guid: 5e8150e0af1262b4fa3e943d35040ddf, type: 3}
   m_PrefabInstance: {fileID: 5374781674970077564}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &199737584
+--- !u!114 &199737582
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -252,9 +252,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 45a66e2f6fc1ea74c8dd9fd8bd324ed0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  m_SpawnedObjectScale: 0.1
   text: {fileID: 531472068}
   textListener: {fileID: 1280753383}
---- !u!114 &199737585
+--- !u!114 &199737583
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -269,7 +270,7 @@ MonoBehaviour:
   <trackablesChanged>k__BackingField:
     m_PersistentCalls:
       m_Calls: []
-  m_SerializedLibrary: {fileID: 11400000, guid: 8218c4c3a4f72c9459d7e1d60ac08540, type: 2}
+  m_SerializedLibrary: {fileID: 11400000, guid: ceee7ae097f6f8e419f6c3871e5593c9, type: 2}
   m_MaxNumberOfMovingImages: 4
   m_TrackedImagePrefab: {fileID: 6995577518223217476, guid: d7dec02207ddfda489d5cede307b6f11, type: 3}
 --- !u!1 &531472066
@@ -329,13 +330,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Found
-
-    Library is not null
-
-    Library count: 1
-
-    Added Listener'
+  m_text: 
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -729,10 +724,10 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 6570739208250686916, guid: 5e8150e0af1262b4fa3e943d35040ddf, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 199737585}
+      addedObject: {fileID: 199737583}
     - targetCorrespondingSourceObject: {fileID: 6570739208250686916, guid: 5e8150e0af1262b4fa3e943d35040ddf, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 199737584}
+      addedObject: {fileID: 199737582}
   m_SourcePrefab: {fileID: 100100000, guid: 5e8150e0af1262b4fa3e943d35040ddf, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:

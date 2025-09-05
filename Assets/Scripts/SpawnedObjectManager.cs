@@ -1,11 +1,11 @@
 using System.Collections;
 using System.Collections.Generic;
-using TMPro;
 using UnityEngine;
 
 public class SpawnedObjectManager : MonoBehaviour
 {
-    [SerializeField] TextMeshProUGUI text;
+    [SerializeField, Range(0.01f, 1f)]
+    float m_SpawnedObjectScale = 0.1f;
 
     [SerializeField]
     List<GameObject> m_Prefabs;
@@ -21,12 +21,6 @@ public class SpawnedObjectManager : MonoBehaviour
     List<GameObject> m_Spawned = new();
     int spawned_index = 0;
 
-    void UpdateText()
-    {
-        text.text = $"CanSpawn: {CanSpawn}\n";
-        text.text += $"Spawned: {m_Spawned.Count}. Max Spawned: {maxSpawned}";
-    }
-
 
     Coroutine delay = null;
     bool canSpawn = true;
@@ -41,8 +35,8 @@ public class SpawnedObjectManager : MonoBehaviour
     IEnumerator DelaySpawn()
     {
         yield return new WaitForSecondsRealtime(.5f);
-        CanSpawn = true;
         delay = null;
+        CanSpawn = true;
     }
 
 
@@ -53,7 +47,7 @@ public class SpawnedObjectManager : MonoBehaviour
         if (m_Spawned.Count < maxSpawned)
         {
             var obj = Instantiate(m_Prefabs[m_Index]);
-            obj.transform.localScale = Vector3.one * .3f;
+            obj.transform.localScale = Vector3.one * m_SpawnedObjectScale;
             m_Spawned.Add(obj);
         }
         m_Spawned[spawned_index++].transform.SetPositionAndRotation(p.position, p.rotation);
@@ -66,6 +60,4 @@ public class SpawnedObjectManager : MonoBehaviour
     {
         m_Index = index;
     }
-
-    void Update() => UpdateText();
 }

@@ -6,6 +6,8 @@ using UnityEngine.XR.ARFoundation;
 [RequireComponent(typeof(ARTrackedImageManager))]
 public class ARImageTracking : MonoBehaviour
 {
+    [SerializeField, Range(0.01f, 1f)]
+    float m_SpawnedObjectScale = 0.1f;
 
     [SerializeField]
     List<GameObject> m_Prefabs = new();
@@ -40,7 +42,7 @@ public class ARImageTracking : MonoBehaviour
         if (obj == null)
         {
             obj = m_Spawned[imageName] = Instantiate(m_DPrefabs[imageName]);
-            obj.transform.localScale = Vector3.one * 0.1f;
+            obj.transform.localScale = Vector3.one * m_SpawnedObjectScale;
         }
 
         obj.transform.position = trackedImage.pose.position;

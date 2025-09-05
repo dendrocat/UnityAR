@@ -34,7 +34,6 @@ public class ARRaycaster : MonoBehaviour
 
     void Update()
     {
-        if (!m_SpawnedManager.CanSpawn) return;
         if (!TryGetTouchPos(out var touchPos))
             return;
 
